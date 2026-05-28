@@ -1,0 +1,6 @@
+env_local/
+__pycache__/
+*.pyc
+.cache/
+*.pt
+*.bin
